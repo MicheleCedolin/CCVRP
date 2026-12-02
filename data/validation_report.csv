@@ -1,0 +1,234 @@
+set,instance,variant,solution_file,routes_used,vehicles_K,feasible,objective,reported,vs_reported,bks,vs_bks
+CMT,CMT1,,data/solutions/zou2024/ccvrp_short_run/Christofides_1_50.txt,5,5,1,2230.3488,2230.35,match,2230.35,equal
+CMT,CMT2,,data/solutions/zou2024/ccvrp_short_run/Christofides_2_75.txt,10,10,1,2391.6294,2391.63,match,2391.63,equal
+CMT,CMT3,,data/solutions/zou2024/ccvrp_short_run/Christofides_3_100.txt,8,8,1,4045.4198,4045.42,match,4045.42,equal
+CMT,CMT4,,data/solutions/zou2024/ccvrp_short_run/Christofides_4_150.txt,12,12,1,4987.5180,4987.52,match,4987.52,equal
+CMT,CMT11,,data/solutions/zou2024/ccvrp_short_run/Christofides_11_120.txt,7,7,1,7314.5537,7314.55,match,7314.55,equal
+CMT,CMT12,,data/solutions/zou2024/ccvrp_short_run/Christofides_12_100.txt,10,10,1,3558.9250,3558.92,match,3558.92,equal
+GWKC,GWKC1,,data/solutions/zou2024/ccvrp_long_run/Golden_ 1_240.txt,9,9,1,54739.8533,54739.85,match,54675.49,above BKS (+0.118%)
+GWKC,GWKC1,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_ 1_240.txt,9,9,1,54739.8549,54739.85,match,54675.49,above BKS (+0.118%)
+GWKC,GWKC2,,data/solutions/zou2024/ccvrp_long_run/Golden_ 2_320.txt,10,10,1,100560.1663,100560.16,match,100560.16,equal
+GWKC,GWKC2,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_ 2_320.txt,10,10,1,100560.1733,100560.16,differs (+0.01),100560.16,above BKS (+0.000%)
+GWKC,GWKC3,,data/solutions/zou2024/ccvrp_long_run/Golden_ 3_400.txt,10,10,1,170923.5570,170923.53,differs (+0.03),170923.53,above BKS (+0.000%)
+GWKC,GWKC3,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_ 3_400.txt,10,10,1,170923.5618,170923.54,differs (+0.02),170923.53,above BKS (+0.000%)
+GWKC,GWKC4,,data/solutions/zou2024/ccvrp_long_run/Golden_ 4_480.txt,10,10,1,261993.3403,261993.33,match,261993.00,above BKS (+0.000%)
+GWKC,GWKC4,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_ 4_480.txt,10,10,1,261993.3495,261993.34,match,261993.00,above BKS (+0.000%)
+GWKC,GWKC5,,data/solutions/zou2024/ccvrp_long_run/Golden_ 5_200.txt,5,5,1,114163.6306,114163.63,match,114163.63,equal
+GWKC,GWKC5,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_ 5_200.txt,5,5,1,114163.6299,114163.63,match,114163.63,equal
+GWKC,GWKC6,,data/solutions/zou2024/ccvrp_long_run/Golden_ 6_280.txt,7,7,1,140430.0886,140430.09,match,140430.09,equal
+GWKC,GWKC6,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_ 6_280.txt,7,7,1,140430.0914,140430.09,match,140430.09,equal
+GWKC,GWKC7,,data/solutions/zou2024/ccvrp_long_run/Golden_ 7_360.txt,8,8,1,178880.4223,178880.42,match,178880.42,equal
+GWKC,GWKC7,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_ 7_360.txt,8,8,1,179061.2354,179129.79,differs (-68.55),178880.42,above BKS (+0.101%)
+GWKC,GWKC8,,data/solutions/zou2024/ccvrp_long_run/Golden_ 8_440.txt,10,10,1,193659.1151,193659.18,differs (-0.06),193659.14,below BKS (-0.000%)
+GWKC,GWKC8,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_ 8_440.txt,10,10,1,193678.2719,193686.84,differs (-8.57),193659.14,above BKS (+0.010%)
+GWKC,GWKC9,,data/solutions/zou2024/ccvrp_long_run/Golden_ 9_255.txt,14,14,1,4721.3898,4721.39,match,4721.39,equal
+GWKC,GWKC9,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_ 9_255.txt,14,14,1,4721.3898,4721.39,match,4721.39,equal
+GWKC,GWKC10,,data/solutions/zou2024/ccvrp_long_run/Golden_10_323.txt,16,16,1,6712.5255,6712.53,match,6706.25,above BKS (+0.094%)
+GWKC,GWKC10,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_10_323.txt,16,16,1,6712.5666,6712.53,differs (+0.04),6706.25,above BKS (+0.094%)
+GWKC,GWKC11,,data/solutions/zou2024/ccvrp_long_run/Golden_11_399.txt,18,18,1,9210.4513,9210.32,differs (+0.13),9210.32,above BKS (+0.001%)
+GWKC,GWKC11,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_11_399.txt,18,18,1,9210.9234,9210.32,differs (+0.60),9210.32,above BKS (+0.007%)
+GWKC,GWKC12,,data/solutions/zou2024/ccvrp_long_run/Golden_12_483.txt,19,19,1,12487.8415,12487.40,differs (+0.44),12487.40,above BKS (+0.004%)
+GWKC,GWKC12,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_12_483.txt,19,19,1,12487.4719,12490.93,differs (-3.46),12487.40,above BKS (+0.001%)
+GWKC,GWKC13,,data/solutions/zou2024/ccvrp_long_run/Golden_13_252.txt,26,26,1,3627.3989,3627.39,match,3627.39,equal
+GWKC,GWKC13,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_13_252.txt,26,26,1,3627.4409,3627.45,match,3627.39,above BKS (+0.001%)
+GWKC,GWKC14,,data/solutions/zou2024/ccvrp_long_run/Golden_14_320.txt,29,29,1,5187.5557,5187.56,match,5187.56,equal
+GWKC,GWKC14,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_14_320.txt,29,29,1,5188.0547,5196.47,differs (-8.42),5187.56,above BKS (+0.010%)
+GWKC,GWKC15,,data/solutions/zou2024/ccvrp_long_run/Golden_15_396.txt,33,33,1,6999.5999,6999.60,match,6999.60,equal
+GWKC,GWKC15,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_15_396.txt,33,33,1,7001.4059,7001.42,differs (-0.01),6999.60,above BKS (+0.026%)
+GWKC,GWKC16,,data/solutions/zou2024/ccvrp_long_run/Golden_16_480.txt,37,37,1,9233.7992,9233.95,differs (-0.15),9233.95,below BKS (-0.002%)
+GWKC,GWKC16,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_16_480.txt,37,37,1,9237.7818,9238.74,differs (-0.96),9233.95,above BKS (+0.041%)
+GWKC,GWKC17,,data/solutions/zou2024/ccvrp_long_run/Golden_17_240.txt,22,22,1,3059.4198,3059.42,match,3059.42,equal
+GWKC,GWKC17,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_17_240.txt,22,22,1,3059.4212,3059.42,match,3059.42,equal
+GWKC,GWKC18,,data/solutions/zou2024/ccvrp_long_run/Golden_18_300.txt,27,27,1,4199.4249,4199.42,match,4199.42,equal
+GWKC,GWKC18,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_18_300.txt,27,27,1,4201.0591,4206.01,differs (-4.95),4199.42,above BKS (+0.039%)
+GWKC,GWKC19,,data/solutions/zou2024/ccvrp_long_run/Golden_19_360.txt,33,33,1,5496.6588,5496.39,differs (+0.27),5496.39,above BKS (+0.005%)
+GWKC,GWKC19,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_19_360.txt,33,33,1,5496.6580,5496.66,match,5496.39,above BKS (+0.005%)
+GWKC,GWKC20,,data/solutions/zou2024/ccvrp_long_run/Golden_20_420.txt,38,38,1,7182.2206,7183.12,differs (-0.90),7183.12,below BKS (-0.013%)
+GWKC,GWKC20,short_run,data/solutions/zou2024/ccvrp_short_run/Golden_20_420.txt,38,38,1,7188.5206,7189.15,differs (-0.63),7183.12,above BKS (+0.075%)
+L,L1,,data/solutions/zou2024/ccvrp_long_run/Li_21_560.txt,10,10,1,373769.5233,373769.51,differs (+0.01),373769.51,above BKS (+0.000%)
+L,L1,short_run,data/solutions/zou2024/ccvrp_short_run/Li_21_560.txt,10,10,1,373769.5313,373769.53,match,373769.51,above BKS (+0.000%)
+L,L2,,data/solutions/zou2024/ccvrp_long_run/Li_22_600.txt,14,14,1,218209.7953,218209.79,match,218209.79,equal
+L,L2,short_run,data/solutions/zou2024/ccvrp_short_run/Li_22_600.txt,14,14,1,218234.9131,218255.11,differs (-20.20),218209.79,above BKS (+0.012%)
+L,L3,,data/solutions/zou2024/ccvrp_long_run/Li_23_640.txt,10,10,1,506252.1798,506252.15,differs (+0.03),506252.00,above BKS (+0.000%)
+L,L3,short_run,data/solutions/zou2024/ccvrp_short_run/Li_23_640.txt,10,10,0,467984.9090,506252.21,differs (-38267.30),506252.00,below BKS (-7.559%)
+L,L4,,data/solutions/zou2024/ccvrp_long_run/Li_24_720.txt,10,10,1,659441.2136,659441.19,differs (+0.02),659440.00,above BKS (+0.000%)
+L,L4,short_run,data/solutions/zou2024/ccvrp_short_run/Li_24_720.txt,10,10,1,659441.1991,659441.23,differs (-0.03),659440.00,above BKS (+0.000%)
+L,L5,,data/solutions/zou2024/ccvrp_long_run/Li_25_760.txt,17,17,1,251450.7322,251460.65,differs (-9.92),251460.65,below BKS (-0.004%)
+L,L5,short_run,data/solutions/zou2024/ccvrp_short_run/Li_25_760.txt,17,17,1,251552.9227,251582.73,differs (-29.81),251460.65,above BKS (+0.037%)
+L,L6,,data/solutions/zou2024/ccvrp_long_run/Li_26_800.txt,10,10,1,833336.6589,833336.66,match,833336.66,equal
+L,L6,short_run,data/solutions/zou2024/ccvrp_short_run/Li_26_800.txt,10,10,1,833336.6702,833336.74,differs (-0.07),833336.66,equal
+L,L7,,data/solutions/zou2024/ccvrp_long_run/Li_27_840.txt,19,19,1,262794.0930,262794.11,differs (-0.02),262794.11,below BKS (-0.000%)
+L,L7,short_run,data/solutions/zou2024/ccvrp_short_run/Li_27_840.txt,19,19,1,262861.3756,262881.75,differs (-20.37),262794.11,above BKS (+0.026%)
+L,L8,,data/solutions/zou2024/ccvrp_long_run/Li_28_880.txt,10,10,1,1027938.5730,1027938.58,match,1027938.58,equal
+L,L8,short_run,data/solutions/zou2024/ccvrp_short_run/Li_28_880.txt,10,10,1,1027938.5730,1027938.60,differs (-0.03),1027938.58,equal
+L,L9,,data/solutions/zou2024/ccvrp_long_run/Li_29_960.txt,10,10,1,1243246.8308,1243246.88,differs (-0.05),1243246.88,below BKS (-0.000%)
+L,L9,short_run,data/solutions/zou2024/ccvrp_short_run/Li_29_960.txt,10,10,1,1243246.8921,1243246.88,differs (+0.01),1243246.88,above BKS (+0.000%)
+L,L10,,data/solutions/zou2024/ccvrp_long_run/Li_30_1040.txt,10,10,1,1479261.5542,1479261.66,differs (-0.11),1479261.66,below BKS (-0.000%)
+L,L10,short_run,data/solutions/zou2024/ccvrp_short_run/Li_30_1040.txt,10,10,1,1479261.5542,1479261.66,differs (-0.11),1479261.66,below BKS (-0.000%)
+L,L11,,data/solutions/zou2024/ccvrp_long_run/Li_31_1120.txt,10,10,1,1735982.6459,1735980.00,differs (+2.65),1735980.00,above BKS (+0.000%)
+L,L11,short_run,data/solutions/zou2024/ccvrp_short_run/Li_31_1120.txt,10,10,1,1735982.6459,1735980.00,differs (+2.65),1735980.00,above BKS (+0.000%)
+L,L12,,data/solutions/zou2024/ccvrp_long_run/Li_32_1200.txt,10,10,1,2013410.2338,2013433.78,differs (-23.55),2013433.78,below BKS (-0.001%)
+L,L12,short_run,data/solutions/zou2024/ccvrp_short_run/Li_32_1200.txt,10,10,1,2013443.1536,2013447.82,differs (-4.67),2013433.78,above BKS (+0.000%)
+A,A-n32-k5,,data/solutions/zou2024/small/A-n32-k5.txt,5,5,1,2192.0000,,,2192.00,equal
+A,A-n33-k5,,data/solutions/zou2024/small/A-n33-k5.txt,5,5,1,1725.0000,,,1725.00,equal
+A,A-n33-k6,,data/solutions/zou2024/small/A-n33-k6.txt,6,6,1,1612.0000,,,1612.00,equal
+A,A-n34-k5,,data/solutions/zou2024/small/A-n34-k5.txt,5,5,1,2104.0000,,,2104.00,equal
+A,A-n36-k5,,data/solutions/zou2024/small/A-n36-k5.txt,5,5,1,2279.0000,,,2279.00,equal
+A,A-n37-k5,,data/solutions/zou2024/small/A-n37-k5.txt,5,5,1,1970.0000,,,1970.00,equal
+A,A-n37-k6,,data/solutions/zou2024/small/A-n37-k6.txt,6,6,1,2241.0000,,,2241.00,equal
+A,A-n38-k5,,data/solutions/zou2024/small/A-n38-k5.txt,5,5,1,2084.0000,,,2084.00,equal
+A,A-n39-k5,,data/solutions/zou2024/small/A-n39-k5.txt,5,5,1,2312.0000,,,2312.00,equal
+A,A-n39-k6,,data/solutions/zou2024/small/A-n39-k6.txt,6,6,1,2216.0000,,,2216.00,equal
+A,A-n44-k6,,data/solutions/zou2024/small/A-n44-k6.txt,6,6,1,2563.0000,,,2563.00,equal
+A,A-n45-k6,,data/solutions/zou2024/small/A-n45-k6.txt,6,6,1,2848.0000,,,2848.00,equal
+A,A-n45-k7,,data/solutions/zou2024/small/A-n45-k7.txt,7,7,1,2831.0000,,,2831.00,equal
+A,A-n46-k7,,data/solutions/zou2024/small/A-n46-k7.txt,7,7,1,2373.0000,,,2373.00,equal
+A,A-n48-k7,,data/solutions/zou2024/small/A-n48-k7.txt,7,7,1,3101.0000,,,3101.00,equal
+A,A-n53-k7,,data/solutions/zou2024/small/A-n53-k7.txt,7,7,1,3115.0000,,,3115.00,equal
+A,A-n54-k7,,data/solutions/zou2024/small/A-n54-k7.txt,7,7,1,3357.0000,,,3357.00,equal
+A,A-n55-k9,,data/solutions/zou2024/small/A-n55-k9.txt,9,9,1,2588.0000,,,2588.00,equal
+A,A-n60-k9,,data/solutions/zou2024/small/A-n60-k9.txt,9,9,1,3446.0000,,,3446.00,equal
+A,A-n61-k9,,data/solutions/zou2024/small/A-n61-k9.txt,9,9,1,2868.0000,,,2868.00,equal
+A,A-n62-k8,,data/solutions/zou2024/small/A-n62-k8.txt,8,8,1,3925.0000,,,3925.00,equal
+A,A-n63-k9,,data/solutions/zou2024/small/A-n63-k9.txt,9,9,1,4630.0000,,,4630.00,equal
+A,A-n63-k10,,data/solutions/zou2024/small/A-n63-k10.txt,10,10,1,3256.0000,,,3256.00,equal
+A,A-n64-k9,,data/solutions/zou2024/small/A-n64-k9.txt,9,9,1,4135.0000,,,4135.00,equal
+A,A-n65-k9,,data/solutions/zou2024/small/A-n65-k9.txt,9,9,1,3487.0000,,,3487.00,equal
+A,A-n69-k9,,data/solutions/zou2024/small/A-n69-k9.txt,9,9,1,3528.0000,,,3528.00,equal
+A,A-n80-k10,,data/solutions/zou2024/small/A-n80-k10.txt,10,10,1,5929.0000,,,5929.00,equal
+B,B-n31-k5,,data/solutions/zou2024/small/B-n31-k5.txt,5,5,1,1830.0000,,,1830.00,equal
+B,B-n34-k5,,data/solutions/zou2024/small/B-n34-k5.txt,5,5,1,2271.0000,,,2271.00,equal
+B,B-n35-k5,,data/solutions/zou2024/small/B-n35-k5.txt,5,5,1,2846.0000,,,2846.00,equal
+B,B-n38-k6,,data/solutions/zou2024/small/B-n38-k6.txt,6,6,1,2103.0000,,,2103.00,equal
+B,B-n39-k5,,data/solutions/zou2024/small/B-n39-k5.txt,5,5,1,1960.0000,,,1960.00,equal
+B,B-n41-k6,,data/solutions/zou2024/small/B-n41-k6.txt,6,6,1,2329.0000,,,2329.00,equal
+B,B-n43-k6,,data/solutions/zou2024/small/B-n43-k6.txt,6,6,1,2123.0000,,,2123.00,equal
+B,B-n44-k7,,data/solutions/zou2024/small/B-n44-k7.txt,7,7,1,2295.0000,,,2295.00,equal
+B,B-n45-k5,,data/solutions/zou2024/small/B-n45-k5.txt,5,5,1,2386.0000,,,2386.00,equal
+B,B-n45-k6,,data/solutions/zou2024/small/B-n45-k6.txt,6,6,1,2057.0000,,,2057.00,equal
+B,B-n50-k7,,data/solutions/zou2024/small/B-n50-k7.txt,7,7,1,2261.0000,,,2261.00,equal
+B,B-n50-k8,,data/solutions/zou2024/small/B-n50-k8.txt,8,8,1,2953.0000,,,2953.00,equal
+B,B-n51-k7,,data/solutions/zou2024/small/B-n51-k7.txt,7,7,1,3133.0000,,,3133.00,equal
+B,B-n52-k7,,data/solutions/zou2024/small/B-n52-k7.txt,7,7,1,2573.0000,,,2573.00,equal
+B,B-n56-k7,,data/solutions/zou2024/small/B-n56-k7.txt,7,7,1,2358.0000,,,2358.00,equal
+B,B-n57-k7,,data/solutions/zou2024/small/B-n57-k7.txt,7,7,1,3883.0000,,,3883.00,equal
+B,B-n57-k9,,data/solutions/zou2024/small/B-n57-k9.txt,9,9,1,4500.0000,,,4500.00,equal
+B,B-n63-k10,,data/solutions/zou2024/small/B-n63-k10.txt,10,10,1,4379.0000,,,4379.00,equal
+B,B-n64-k9,,data/solutions/zou2024/small/B-n64-k9.txt,9,9,1,2608.0000,,,2608.00,equal
+B,B-n66-k9,,data/solutions/zou2024/small/B-n66-k9.txt,9,9,1,4120.0000,,,4120.00,equal
+B,B-n67-k10,,data/solutions/zou2024/small/B-n67-k10.txt,10,10,1,2868.0000,,,2868.00,equal
+B,B-n68-k9,,data/solutions/zou2024/small/B-n68-k9.txt,9,9,1,4058.0000,,,4058.00,equal
+E,E-n22-k4,,data/solutions/zou2024/small/E-n22-k4.txt,4,4,1,845.0000,,,845.00,equal
+E,E-n23-k3,,data/solutions/zou2024/small/E-n23-k3.txt,3,3,1,1908.0000,,,1908.00,equal
+E,E-n30-k3,,data/solutions/zou2024/small/E-n30-k3.txt,3,3,1,1987.0000,,,1987.00,equal
+E,E-n33-k4,,data/solutions/zou2024/small/E-n33-k4.txt,4,4,1,2852.0000,,,2852.00,equal
+E,E-n51-k5,,data/solutions/zou2024/small/E-n51-k5.txt,5,5,1,2213.0000,,,2213.00,equal
+E,E-n76-k7,,data/solutions/zou2024/small/E-n76-k7.txt,7,7,1,2920.0000,,,2920.00,equal
+E,E-n76-k8,,data/solutions/zou2024/small/E-n76-k8.txt,8,8,1,2686.0000,,,2686.00,equal
+E,E-n76-k10,,data/solutions/zou2024/small/E-n76-k10.txt,10,10,1,2366.0000,,,2366.00,equal
+E,E-n76-k14,,data/solutions/zou2024/small/E-n76-k14.txt,14,14,1,2080.0000,,,2080.00,equal
+E,E-n101-k8,,data/solutions/zou2024/small/E-n101-k8.txt,8,8,1,3954.0000,,,3954.00,equal
+E,E-n101-k14,,data/solutions/zou2024/small/E-n101-k14.txt,14,14,1,2955.0000,,,2955.00,equal
+M,M-n101-k10,,data/solutions/zou2024/small/M-n101-k10.txt,10,10,1,3565.0000,,,3565.00,equal
+M,M-n121-k7,,data/solutions/zou2024/small/M-n121-k7.txt,7,7,1,7223.0000,,,7223.00,equal
+M,M-n151-k12,,data/solutions/zou2024/small/M-n151-k12.txt,12,12,1,4917.0000,,,4917.00,equal
+P,P-n16-k8,,data/solutions/zou2024/small/P-n16-k8.txt,8,8,1,396.0000,,,396.00,equal
+P,P-n19-k2,,data/solutions/zou2024/small/P-n19-k2.txt,2,2,1,849.0000,,,849.00,equal
+P,P-n20-k2,,data/solutions/zou2024/small/P-n20-k2.txt,2,2,1,924.0000,,,924.00,equal
+P,P-n21-k2,,data/solutions/zou2024/small/P-n21-k2.txt,2,2,1,928.0000,,,928.00,equal
+P,P-n22-k8,,data/solutions/zou2024/small/P-n22-k8.txt,8,8,1,681.0000,,,681.00,equal
+P,P-n23-k8,,data/solutions/zou2024/small/P-n23-k8.txt,8,8,1,616.0000,,,616.00,equal
+P,P-n40-k5,,data/solutions/zou2024/small/P-n40-k5.txt,5,5,1,1541.0000,,,1541.00,equal
+P,P-n45-k5,,data/solutions/zou2024/small/P-n45-k5.txt,5,5,1,1894.0000,,,1894.00,equal
+P,P-n50-k7,,data/solutions/zou2024/small/P-n50-k7.txt,7,7,1,1554.0000,,,1554.00,equal
+P,P-n50-k8,,data/solutions/zou2024/small/P-n50-k8.txt,8,8,1,1533.0000,,,1533.00,equal
+P,P-n50-k10,,data/solutions/zou2024/small/P-n50-k10.txt,10,10,1,1347.0000,,,1347.00,equal
+P,P-n51-k10,,data/solutions/zou2024/small/P-n51-k10.txt,10,10,1,1487.0000,,,1487.00,equal
+P,P-n55-k7,,data/solutions/zou2024/small/P-n55-k7.txt,7,7,1,1764.0000,,,1764.00,equal
+P,P-n55-k8,,data/solutions/zou2024/small/P-n55-k8.txt,8,8,1,1620.0000,,,1620.00,equal
+P,P-n55-k10,,data/solutions/zou2024/small/P-n55-k10.txt,10,10,1,1463.0000,,,1463.00,equal
+P,P-n60-k10,,data/solutions/zou2024/small/P-n60-k10.txt,10,10,1,1704.0000,,,1704.00,equal
+P,P-n60-k15,,data/solutions/zou2024/small/P-n60-k15.txt,15,15,1,1509.0000,,,1509.00,equal
+P,P-n65-k10,,data/solutions/zou2024/small/P-n65-k10.txt,10,10,1,1948.0000,,,1948.00,equal
+P,P-n70-k10,,data/solutions/zou2024/small/P-n70-k10.txt,10,10,1,2121.0000,,,2121.00,equal
+P,P-n76-k4,,data/solutions/zou2024/small/P-n76-k4.txt,4,4,1,4610.0000,,,4610.00,equal
+P,P-n76-k5,,data/solutions/zou2024/small/P-n76-k5.txt,5,5,1,3795.0000,,,3795.00,equal
+P,P-n101-k4,,data/solutions/zou2024/small/P-n101-k4.txt,4,4,1,6943.0000,,,6943.00,equal
+lr,lr01,,data/solutions/zou2024/lr/lr01.txt,5,5,1,545.6907,545.69,match,545.69,equal
+lr,lr02,,data/solutions/zou2024/lr/lr02.txt,5,5,1,832.6870,832.69,match,832.69,equal
+lr,lr03,,data/solutions/zou2024/lr/lr03.txt,5,5,1,832.7790,832.78,match,832.78,equal
+lr,lr04,,data/solutions/zou2024/lr/lr04.txt,10,10,1,2082.2766,2082.28,match,2082.28,equal
+lr,lr05,,data/solutions/zou2024/lr/lr05.txt,10,10,1,1827.4112,1827.41,match,1827.41,equal
+lr,lr06,,data/solutions/zou2024/lr/lr06.txt,10,10,1,1786.9535,1786.95,match,1786.95,equal
+lr,lr07,,data/solutions/zou2024/lr/lr07.txt,20,20,1,5424.5685,5424.57,match,5424.57,equal
+lr,lr08,,data/solutions/zou2024/lr/lr08.txt,20,20,1,3737.3814,3737.38,match,3737.38,equal
+lr,lr09,,data/solutions/zou2024/lr/lr09.txt,20,20,1,3802.8823,3802.88,match,3802.88,equal
+lr,lr10,,data/solutions/zou2024/lr/lr10.txt,20,20,1,2969.8349,2969.84,match,2969.83,equal
+lr,lr11,,data/solutions/zou2024/lr/lr11.txt,20,20,1,3095.2186,3095.22,match,3095.22,equal
+lr,lr12,,data/solutions/zou2024/lr/lr12.txt,20,20,1,3171.7517,3171.75,match,3171.75,equal
+lr,lr10,K25,data/solutions/zou2024/lr/lr10 - 25V.txt,25,25,1,2866.7280,2866.73,match,2866.73,equal
+lr,lr11,K25,data/solutions/zou2024/lr/lr11 - 25V.txt,25,25,1,2978.7825,2978.78,match,2978.78,equal
+lr,lr12,K25,data/solutions/zou2024/lr/lr12 - 25V.txt,25,25,1,3090.3814,3090.38,match,3090.38,equal
+lr,lr13,,data/solutions/zou2024/lr/lr13.txt,25,25,1,8288.4287,8288.43,match,8288.43,equal
+lr,lr14,,data/solutions/zou2024/lr/lr14.txt,25,25,1,7257.3123,7257.31,match,7257.31,equal
+lr,lr15,,data/solutions/zou2024/lr/lr15.txt,25,25,1,8626.1265,8626.13,match,8626.13,equal
+lr,lr16,,data/solutions/zou2024/lr/lr16.txt,25,25,1,5265.3047,5265.31,match,5265.30,equal
+lr,lr17,,data/solutions/zou2024/lr/lr17.txt,25,25,1,6107.3233,6107.32,match,6107.32,equal
+lr,lr18,,data/solutions/zou2024/lr/lr18.txt,25,25,1,5788.7314,5788.73,match,5788.73,equal
+p,p01,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p01.txt,11,11,1,1055.3463,1055.35,match,1055.35,equal
+p,p01,K35,data/solutions/zou2024/p_pr_35_vehicles/p01.txt,35,35,1,712.4945,712.50,match,712.49,equal
+p,p02,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p02.txt,5,5,1,2016.1772,2016.18,match,2016.18,equal
+p,p02,K35,data/solutions/zou2024/p_pr_35_vehicles/p02.txt,35,35,1,712.4945,712.50,match,712.49,equal
+p,p03,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p03.txt,11,11,1,1749.2873,1749.29,match,1749.29,equal
+p,p03,K35,data/solutions/zou2024/p_pr_35_vehicles/p03.txt,35,35,1,950.2504,950.25,match,950.25,equal
+p,p04,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p04.txt,15,15,1,2537.5862,2537.59,match,2537.59,equal
+p,p04,K35,data/solutions/zou2024/p_pr_35_vehicles/p04.txt,35,35,1,1955.3134,1955.31,match,1955.31,equal
+p,p05,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p05.txt,8,8,1,3749.9190,3749.92,match,3749.92,equal
+p,p05,K35,data/solutions/zou2024/p_pr_35_vehicles/p05.txt,35,35,1,1982.3313,1982.33,match,1982.33,equal
+p,p06,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p06.txt,16,16,1,2131.6148,2131.62,match,2131.61,equal
+p,p06,K35,data/solutions/zou2024/p_pr_35_vehicles/p06.txt,35,35,1,1552.1329,1552.13,match,1552.13,equal
+p,p07,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p07.txt,16,16,1,2108.8859,2108.89,match,2108.89,equal
+p,p07,K35,data/solutions/zou2024/p_pr_35_vehicles/p07.txt,35,35,1,1520.4620,1520.46,match,1520.46,equal
+p,p08,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p08.txt,25,25,1,17060.6368,17060.64,match,17060.64,equal
+p,p08,K35,data/solutions/zou2024/p_pr_35_vehicles/p08.txt,35,35,1,15372.5955,15372.60,match,15372.60,equal
+p,p09,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p09.txt,26,26,1,14771.4290,14774.18,differs (-2.75),14774.18,below BKS (-0.019%)
+p,p09,K35,data/solutions/zou2024/p_pr_35_vehicles/p09.txt,35,35,1,13070.7428,13070.74,match,13070.74,equal
+p,p10,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p10.txt,26,26,1,14024.5758,14024.58,match,14024.58,equal
+p,p10,K35,data/solutions/zou2024/p_pr_35_vehicles/p10.txt,35,35,1,12052.5617,12052.56,match,12052.56,equal
+p,p11,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p11.txt,26,26,1,14005.4726,14005.41,differs (+0.06),14005.41,above BKS (+0.000%)
+p,p11,K35,data/solutions/zou2024/p_pr_35_vehicles/p11.txt,35,35,1,11955.5820,11955.58,match,11955.58,equal
+p,p12,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p12.txt,8,8,1,5494.3608,5494.36,match,5494.36,equal
+p,p12,K35,data/solutions/zou2024/p_pr_35_vehicles/p12.txt,35,35,1,2897.0563,2897.06,match,2897.06,equal
+p,p13,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p13.txt,9,9,1,4914.6552,4914.66,match,4914.66,equal
+p,p14,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p14.txt,10,10,1,4491.6358,4491.64,match,4491.64,equal
+p,p15,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p15.txt,16,16,1,10590.4120,10590.41,match,10590.41,equal
+p,p15,K35,data/solutions/zou2024/p_pr_35_vehicles/p15.txt,35,35,1,5794.1125,5794.11,match,5794.11,equal
+p,p16,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p16.txt,17,17,1,10008.2800,10008.28,match,10008.28,equal
+p,p17,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p17.txt,18,18,1,9493.8435,9493.84,match,9493.84,equal
+p,p18,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p18.txt,24,24,1,15720.7315,15720.73,match,15720.73,equal
+p,p18,K35,data/solutions/zou2024/p_pr_35_vehicles/p18.txt,35,35,1,11433.9085,11433.91,match,11433.91,equal
+p,p19,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p19.txt,25,25,1,15105.2615,15105.26,match,15105.26,equal
+p,p20,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p20.txt,26,26,1,14592.5192,14592.52,match,14592.52,equal
+p,p21,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p21.txt,34,34,1,24901.8911,24941.00,differs (-39.11),24941.00,below BKS (-0.157%)
+p,p22,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p22.txt,35,35,1,23993.6098,24010.85,differs (-17.24),24010.85,below BKS (-0.072%)
+p,p23,original_fleet,data/solutions/zou2024/p_pr_original_fleet/p23.txt,36,36,1,23335.9421,23372.41,differs (-36.47),23372.41,below BKS (-0.156%)
+pr,pr01,original_fleet,data/solutions/zou2024/p_pr_original_fleet/pr01.txt,4,4,1,3748.1063,3748.11,match,3748.11,equal
+pr,pr01,K35,data/solutions/zou2024/p_pr_35_vehicles/pr01.txt,35,35,1,1261.5253,1261.53,match,1261.53,equal
+pr,pr02,original_fleet,data/solutions/zou2024/p_pr_original_fleet/pr02.txt,8,8,1,4834.4554,4834.46,match,4834.46,equal
+pr,pr02,K35,data/solutions/zou2024/p_pr_35_vehicles/pr02.txt,35,35,1,2572.8361,2572.84,match,2572.84,equal
+pr,pr03,original_fleet,data/solutions/zou2024/p_pr_original_fleet/pr03.txt,11,11,1,8353.0508,8353.05,match,8353.05,equal
+pr,pr03,K35,data/solutions/zou2024/p_pr_35_vehicles/pr03.txt,35,35,1,4462.4976,4462.50,match,4462.50,equal
+pr,pr04,original_fleet,data/solutions/zou2024/p_pr_original_fleet/pr04.txt,14,14,1,9071.4446,9071.45,match,9071.44,equal
+pr,pr04,K35,data/solutions/zou2024/p_pr_35_vehicles/pr04.txt,35,35,1,5804.1523,5804.15,match,5804.15,equal
+pr,pr05,original_fleet,data/solutions/zou2024/p_pr_original_fleet/pr05.txt,19,19,1,9469.5064,9469.51,match,9469.51,equal
+pr,pr05,K35,data/solutions/zou2024/p_pr_35_vehicles/pr05.txt,35,35,1,7120.2237,7120.22,match,7120.22,equal
+pr,pr06,original_fleet,data/solutions/zou2024/p_pr_original_fleet/pr06.txt,23,23,1,10792.0319,10799.16,differs (-7.13),10799.16,below BKS (-0.066%)
+pr,pr06,K35,data/solutions/zou2024/p_pr_35_vehicles/pr06.txt,35,35,1,8603.8479,8603.85,match,8603.85,equal
+pr,pr07,original_fleet,data/solutions/zou2024/p_pr_original_fleet/pr07.txt,6,6,1,4760.6461,4760.65,match,4760.65,equal
+pr,pr07,K35,data/solutions/zou2024/p_pr_35_vehicles/pr07.txt,35,35,1,1723.6268,1723.63,match,1723.63,equal
+pr,pr08,original_fleet,data/solutions/zou2024/p_pr_original_fleet/pr08.txt,12,12,1,6997.1053,6997.11,match,6997.11,equal
+pr,pr08,K35,data/solutions/zou2024/p_pr_35_vehicles/pr08.txt,35,35,1,4004.1134,4004.11,match,4004.11,equal
+pr,pr09,original_fleet,data/solutions/zou2024/p_pr_original_fleet/pr09.txt,17,17,1,9027.8199,9027.82,match,9027.82,equal
+pr,pr09,K35,data/solutions/zou2024/p_pr_35_vehicles/pr09.txt,35,35,1,5889.0232,5889.02,match,5889.02,equal
+pr,pr10,original_fleet,data/solutions/zou2024/p_pr_original_fleet/pr10.txt,24,24,1,11163.9769,11188.54,differs (-24.56),11188.54,below BKS (-0.220%)
+pr,pr10,K35,data/solutions/zou2024/p_pr_35_vehicles/pr10.txt,35,35,1,9113.4866,9113.49,match,9113.49,equal

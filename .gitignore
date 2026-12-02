@@ -1,0 +1,21 @@
+# Copyrighted papers: never publish
+Literature/
+*.pdf
+*.PDF
+
+# Unpublished manuscript and literature review: keep out of the public repository
+manuscript/
+docs/literature_review.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editors / Office
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/

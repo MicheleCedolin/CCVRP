@@ -1,0 +1,5 @@
+* text=auto
+# benchmark files are kept byte-identical to their sources
+data/** -text
+data/*.csv text
+data/*.md text
